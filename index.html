@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1.0">
+<title>Les Élites Awards — Réservation & Nominations</title>
+<link rel="stylesheet" href="styles.css">
+<script src="scroll-position.js" defer></script>
+<script src="supabase.config.js" defer></script>
+<script src="supabase-client.js" defer></script>
+  <script src="gala-forms.js" defer></script>
+</head>
+<body id="haut">
+<header><div class="container nav"><div class="brand"><img src="Logo_Les_Elites_Awards.png" alt="Les Élites Awards" width="861" height="575"></div><nav class="navlinks"><a href="billetterie.html">Billetterie</a><a href="nomine.html">Nominations</a><a href="sponsors.html">Sponsoring</a></nav><a class="btn gold" href="billetterie.html">Réserver</a></div></header>
+
+<main>
+<section class="hero"><div class="container hero-content"><img class="hero-partners" src="FORUM%20F.png" alt="Forum du Futur RDC 2060 et Ambassadeur du Futur" width="342" height="79"><span class="kicker">Think Tank RDC Stratégie</span><h1><img src="Logo_Les_Elites_Awards.png" alt="Les &Eacute;lites Awards" width="861" height="575"></h1>
+<div class="hero-event">
+  <div class="hero-event-details"><strong>Fleuve Congo Hôtel</strong><span><time id="event-start" datetime="2026-12-23T18:00:00+01:00">23 décembre 2026 à 18 h</time> – <time datetime="2026-12-23T22:00:00+01:00">22 h</time> (heure de Kinshasa)</span></div>
+  <div id="event-countdown" class="event-countdown" role="timer" aria-label="Temps restant avant le gala" hidden>
+    <span><strong data-unit="days"></strong> jours</span>
+    <span><strong data-unit="hours"></strong> h</span>
+    <span><strong data-unit="minutes"></strong> min</span>
+    <span><strong data-unit="seconds"></strong> s</span>
+  </div>
+</div>
+<h2>Célébration des ambassadeurs du futur</h2><p>Une cérémonie prestigieuse qui célèbre le talent, l’audace, l’innovation, le leadership et celles et ceux dont les réalisations inspirent et font la différence.</p><div class="actions"><a class="btn gold" href="billetterie.html">Réserver un billet</a><a class="btn outline" href="nomine.html">Soumettre une nomination</a><a class="btn outline" href="sponsors.html">Devenir sponsor</a></div>
+<img class="hero-trophy" src="Trophee_E_seul.png" alt="Trophée des Élites Awards" width="649" height="1892">
+</div></section>
+
+<section class="evening-gallery" id="galerie" aria-label="Galerie de la soirée">
+  <div class="container">
+    <div class="evening-gallery-grid">
+      <img src="HAP_2420.webp" alt="Invités attablés dans la salle de réception" width="1600" height="1064" loading="lazy" decoding="async">
+      <img src="HAP_2488.webp" alt="Invités en conversation autour d’une table de réception" width="1600" height="1064" loading="lazy" decoding="async">
+    </div>
+  </div>
+</section>
+
+<section id="billetterie"><div class="container"><div class="head"><div><span class="kicker">Participer</span><h2>Trois façons de participer</h2></div><p>Réservez votre billet, rejoignez l’événement comme sponsor ou soumettez une candidature dans l’une des catégories de trophées.</p></div><div class="cards">
+<div class="card"><b>01 / BILLETTERIE</b><h3>Réserver un billet</h3><p>Enregistrez votre réservation pour la soirée des Élites Awards.</p><a class="btn gold" href="billetterie.html">Réserver</a></div>
+<div class="card"><b>02 / SPONSORING</b><h3>Devenir sponsor</h3><p>Associez votre marque à une cérémonie dédiée à l’excellence et à l’impact.</p><a class="btn outline" href="sponsors.html">Voir les offres</a></div>
+<div class="card"><b>03 / NOMINATIONS</b><h3>Postuler à un prix</h3><p>Choisissez une catégorie et présentez votre parcours ou celui de votre candidat.</p><a class="btn outline" href="nomine.html">Voir les catégories</a></div>
+</div></div></section>
+
+<section class="forms" id="formulaires"><div class="container"><div class="head"><div><span class="kicker">Formulaires</span><h2>Effectuez votre demande</h2></div></div>
+<div class="formgrid"><aside class="side"><h3 id="sideTitle">Réservation de billet</h3><p id="sideText">Choisissez votre billet et indiquez vos coordonnées.</p><div class="note">Le paiement en ligne est indisponible.</div></aside>
+<div class="formcard">
+
+<div class="panel active" id="panel-ticket"><h3>Billetterie</h3><form id="ticketForm" method="post" autocomplete="off" data-draft-status="ticketOk"><div class="grid2"><div class="field"><label>Nom complet</label><input name="name" required></div><div class="field"><label for="ticket-phone">Téléphone (+243)</label><input id="ticket-phone" type="tel" name="phone" placeholder="+243 000 000 000" required></div></div><div class="grid2"><div class="field"><label>Email</label><input type="email" name="email" required></div><div class="field"><label>Type de billet</label><select id="ticketChoice" name="ticket"><option value="Standard">Standard – 100 $</option><option value="VIP">VIP – 250 $</option><option value="Table 8 pers.">Table 8 pers. – 1 500 $</option></select></div></div><div class="grid2"><div class="field"><label>Quantité</label><input type="number" min="1" value="1" name="qty" required></div><div class="field"><label>Mode de paiement</label><select name="payment"><option>Mobile Money</option><option>Virement bancaire</option><option>Carte bancaire</option><option>Paiement sur place</option></select></div></div><div class="field"><label>Entreprise / Organisation</label><input name="org"></div><small>Le nom et le numéro de téléphone seront visibles dans le tableau public.</small><div class="form-actions"><button class="btn gold" type="submit" disabled>Envoyer le dossier</button><button class="btn outline" type="button" data-save-draft disabled>Enregistrer le brouillon</button></div></form><div class="success" id="ticketOk" role="status"></div></div>
+
+
+</div></div></div></section>
+</main>
+<footer><div class="container">© 2026 Les Élites Awards — Think Tank RDC Stratégie · <a href="tableau-de-bord.html">Tableau de bord</a></div></footer>
+<a class="back-to-top" href="#haut" aria-label="Retour en haut de page" title="Retour en haut de page"><span aria-hidden="true">&uarr;</span></a>
+
+<script>
+  if ("IntersectionObserver" in window && matchMedia("(prefers-reduced-motion: no-preference)").matches) {
+    const revealObserver = new IntersectionObserver(entries => {
+      for (const entry of entries) {
+        if (!entry.isIntersecting) continue;
+        entry.target.classList.add("scroll-reveal");
+        revealObserver.unobserve(entry.target);
+      }
+    }, { threshold: .05 });
+
+    const revealGroups = [
+      [".hero-content", ".kicker, h1, h2, p, .actions"],
+      [".head", "div, h2, p"],
+      [".evening-gallery-grid", "img"],
+      [".cards", ".card"],
+      [".sector", ".sector-head"],
+      [".cats", ".cat"],
+      ["#formulaires > .container", ".formgrid"]
+    ];
+
+    for (const [selector, targets] of revealGroups) {
+      for (const group of document.querySelectorAll(selector)) {
+        const items = Array.from(group.children).filter(child => child.matches(targets));
+        items.forEach((item, index) => {
+          item.style.setProperty("--reveal-delay", Math.min(index, 3) * 75 + "ms");
+          revealObserver.observe(item);
+        });
+      }
+    }
+  }
+</script>
+<script>
+  (() => {
+    const start = Date.parse(document.getElementById("event-start").dateTime);
+    const countdown = document.getElementById("event-countdown");
+    const units = Array.from(countdown.querySelectorAll("[data-unit]"));
+    const interval = window.setInterval(updateCountdown, 1000);
+
+    function updateCountdown() {
+      const remaining = Math.max(0, Math.ceil((start - Date.now()) / 1000));
+      const values = [
+        Math.floor(remaining / 86400),
+        Math.floor(remaining / 3600) % 24,
+        Math.floor(remaining / 60) % 60,
+        remaining % 60
+      ];
+      units.forEach((unit, index) => {
+        unit.textContent = String(values[index]).padStart(2, "0");
+      });
+      countdown.hidden = remaining === 0;
+      if (remaining === 0) window.clearInterval(interval);
+    }
+
+    updateCountdown();
+  })();
+</script>
+</body></html>

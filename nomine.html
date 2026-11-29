@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1.0">
+<title>Nominations — Les Élites Awards</title>
+<link rel="stylesheet" href="styles.css">
+<script src="scroll-position.js" defer></script>
+<script src="supabase.config.js" defer></script>
+<script src="supabase-client.js" defer></script>
+  <script src="gala-forms.js" defer></script>
+</head>
+<body id="haut">
+<header><div class="container nav"><a class="brand" href="index.html" aria-label="Accueil — Les Élites Awards"><img src="Logo_Les_Elites_Awards.png" alt="Les Élites Awards" width="861" height="575"></a><nav class="navlinks"><a href="billetterie.html">Billetterie</a><a href="index.html">Accueil</a><a href="sponsors.html">Sponsoring</a></nav><a class="btn gold" href="billetterie.html">Réserver</a></div></header>
+<main>
+<div class="nomination-cover">
+  <img class="nomination-banner" src="ent%20section.png" alt="Collection de trophées et de plaques de distinction" width="1536" height="1024">
+  <div class="container nomination-heading">
+    <span class="kicker">Nominations</span>
+    <h1>Catégories de trophées</h1>
+  </div>
+</div>
+<section id="nominations"><div class="container"><div class="head"><p>Chaque bouton « Postuler » ouvre automatiquement le formulaire de nomination avec la catégorie sélectionnée.</p></div><div class="sectors">
+<article class="sector"><div class="sector-head"><b>SECTEUR 1</b><h2>SCIENCES, TECHNOLOGIES &amp; RECHERCHE INNOVANTE</h2></div>
+<div class="cats">
+<div class="cat"><h3>Prix de la révélation technologique, de l’innovation et énergie du futur</h3><a class="btn gold" href="#candidature" data-category="Prix+de+la+r%C3%A9v%C3%A9lation+technologique%2C+de+l%E2%80%99innovation+et+%C3%A9nergie+du+futur">Postuler</a></div>
+<div class="cat"><h3>Grand Prix de la Trajectoire Scientifique</h3><a class="btn gold" href="#candidature" data-category="Grand+Prix+de+la+Trajectoire+Scientifique">Postuler</a></div>
+</div></article>
+<article class="sector"><div class="sector-head"><b>SECTEUR 2</b><h2>INDUSTRIES CULTURELLES, CRÉATIVES, MODE ET LIFESTYLE</h2></div>
+<div class="cats">
+<div class="cat"><h3>Prix de la Révélation Musicale</h3><a class="btn gold" href="#candidature" data-category="Prix+de+la+R%C3%A9v%C3%A9lation+Musicale">Postuler</a></div>
+<div class="cat"><h3>Prix Spécial « Femme, Art et Culture »</h3><a class="btn gold" href="#candidature" data-category="Prix+Sp%C3%A9cial+%C2%AB+Femme%2C+Art+et+Culture+%C2%BB">Postuler</a></div>
+<div class="cat"><h3>Prix des Arts Visuels et créativité</h3><a class="btn gold" href="#candidature" data-category="Prix+des+Arts+Visuels+et+cr%C3%A9ativit%C3%A9">Postuler</a></div>
+</div></article>
+<article class="sector"><div class="sector-head"><b>SECTEUR 3</b><h2>LITTÉRATURE ET ART ORATOIRE</h2></div>
+<div class="cats">
+<div class="cat"><h3>Prix de la littérature</h3><a class="btn gold" href="#candidature" data-category="Prix+de+la+litt%C3%A9rature">Postuler</a></div>
+<div class="cat"><h3>Prix de la performance oratoire</h3><a class="btn gold" href="#candidature" data-category="Prix+de+la+performance+oratoire">Postuler</a></div>
+</div></article>
+<article class="sector"><div class="sector-head"><b>SECTEUR 4</b><h2>ENTREPRENEURIAT ET INNOVATION</h2></div>
+<div class="cats">
+<div class="cat"><h3>Prix de l'impact entrepreneuriat</h3><a class="btn gold" href="#candidature" data-category="Prix+de+l%27impact+entrepreneuriat">Postuler</a></div>
+<div class="cat"><h3>Prix de l'entrepreneur du futur</h3><a class="btn gold" href="#candidature" data-category="Prix+de+l%27entrepreneur+du+futur">Postuler</a></div>
+</div></article>
+<article class="sector"><div class="sector-head"><b>SECTEUR 5</b><h2>ÉCONOMIE ET FINANCE</h2></div>
+<div class="cats">
+<div class="cat"><h3>Prix du meilleur incubateur et accélérateur de croissance</h3><a class="btn gold" href="#candidature" data-category="Prix+du+meilleur+incubateur+et+acc%C3%A9l%C3%A9rateur+de+croissance">Postuler</a></div>
+<div class="cat"><h3>Prix des universités pionnières</h3><a class="btn gold" href="#candidature" data-category="Prix+des+universit%C3%A9s+pionni%C3%A8res">Postuler</a></div>
+</div></article>
+<article class="sector"><div class="sector-head"><b>SECTEUR 6</b><h2>POLITIQUE, GOUVERNANCE ET LEADERSHIP STRATÉGIQUE</h2></div>
+<div class="cats">
+<div class="cat"><h3>Prix Ambassadeur de la jeunesse</h3><a class="btn gold" href="#candidature" data-category="Prix+Ambassadeur+de+la+jeunesse">Postuler</a></div>
+<div class="cat"><h3>Prix du leadership intégrité, bonne gouvernance et éthique</h3><a class="btn gold" href="#candidature" data-category="Prix+du+leadership+int%C3%A9grit%C3%A9%2C+bonne+gouvernance+et+%C3%A9thique">Postuler</a></div>
+<div class="cat"><h3>Prix de la carrière inspirante et modèle de réussite</h3><a class="btn gold" href="#candidature" data-category="Prix+de+la+carri%C3%A8re+inspirante+et+mod%C3%A8le+de+r%C3%A9ussite">Postuler</a></div>
+</div></article>
+<article class="sector"><div class="sector-head"><b>SECTEUR 7 — PRIX DU JURY</b><h2>MÉDIAS, INFOS, RÉSEAUX SOCIAUX ET CRÉATION DIGITALE</h2></div>
+<div class="cats">
+<div class="cat"><h3>Prix de la Création de Contenu Digital &amp; Influence d’Impact</h3><a class="btn gold" href="#candidature" data-category="Prix+de+la+Cr%C3%A9ation+de+Contenu+Digital+%26+Influence+d%E2%80%99Impact">Postuler</a></div>
+<div class="cat"><h3>Médias d'Impact</h3><a class="btn gold" href="#candidature" data-category="M%C3%A9dias+d%27Impact">Postuler</a></div>
+<div class="cat"><h3>Journaliste d'Impact</h3><a class="btn gold" href="#candidature" data-category="Journaliste+d%27Impact">Postuler</a></div>
+</div></article>
+<article class="sector"><div class="sector-head"><b>SECTEUR 8</b><h2>PRIX SPÉCIAUX, SPORT &amp; IMPACT SOCIAL</h2></div>
+<div class="cats">
+<div class="cat"><h3>Trophée d’Honneur</h3><a class="btn gold" href="#candidature" data-category="Troph%C3%A9e+d%E2%80%99Honneur">Postuler</a></div>
+<div class="cat"><h3>Prix de révélation du football congolais — Légendes du Football Congolais</h3><a class="btn gold" href="#candidature" data-category="Prix+de+r%C3%A9v%C3%A9lation+du+football+congolais+%E2%80%94+L%C3%A9gendes+du+Football+Congolais">Postuler</a></div>
+<div class="cat"><h3>Prix de l’Ambassadeur du Sport &amp; Soft Power Congolais</h3><a class="btn gold" href="#candidature" data-category="Prix+de+l%E2%80%99Ambassadeur+du+Sport+%26+Soft+Power+Congolais">Postuler</a></div>
+</div></article>
+</div></div></section>
+<section class="forms" id="candidature" aria-labelledby="nomination-title">
+<div class="container formcard">
+<div><h2 id="nomination-title">Préparer une candidature</h2><form id="nominationForm" method="post" autocomplete="off" data-draft-status="nominationOk"><div class="field"><label>Catégorie choisie</label><select id="categorySelect" name="category" required>
+<option>Prix de la révélation technologique, de l’innovation et énergie du futur</option>
+<option>Grand Prix de la Trajectoire Scientifique</option>
+<option>Prix de la Révélation Musicale</option>
+<option>Prix Spécial « Femme, Art et Culture »</option>
+<option>Prix des Arts Visuels et créativité</option>
+<option>Prix de la littérature</option>
+<option>Prix de la performance oratoire</option>
+<option>Prix de l'impact entrepreneuriat</option>
+<option>Prix de l'entrepreneur du futur</option>
+<option>Prix du meilleur incubateur et accélérateur de croissance</option>
+<option>Prix des universités pionnières</option>
+<option>Prix Ambassadeur de la jeunesse</option>
+<option>Prix du leadership intégrité, bonne gouvernance et éthique</option>
+<option>Prix de la carrière inspirante et modèle de réussite</option>
+<option>Prix de la Création de Contenu Digital &amp; Influence d’Impact</option>
+<option>Médias d'Impact</option>
+<option>Journaliste d'Impact</option>
+<option>Trophée d’Honneur</option>
+<option>Prix de révélation du football congolais — Légendes du Football Congolais</option>
+<option>Prix de l’Ambassadeur du Sport &amp; Soft Power Congolais</option>
+</select></div><div class="grid2"><div class="field"><label>Nom complet du candidat</label><input name="candidate" required></div><div class="field"><label>Organisation / fonction</label><input name="role"></div></div><div class="grid2"><div class="field"><label for="nomination-phone">Téléphone (+243)</label><input id="nomination-phone" type="tel" name="phone" placeholder="+243 000 000 000" required></div><div class="field"><label>Email</label><input type="email" name="email" required></div></div><div class="field"><label>Présentation du parcours</label><textarea name="bio" required></textarea></div>
+<div class="nomination-criteria">
+  <h3>Critères de nomination</h3>
+  <ol>
+    <li><strong>Probité.</strong> Éthique, intégrité et responsabilité.</li>
+    <li><strong>Vision.</strong> Anticipation, ambition et capacité à façonner l’avenir.</li>
+    <li><strong>Audace.</strong> Courage d’innover, d’entreprendre et de repousser les limites.</li>
+    <li><strong>Influence.</strong> Capacité à inspirer, mobiliser et conduire le changement.</li>
+    <li><strong>Héritage.</strong> Impact durable et empreinte positive laissée à la société.</li>
+  </ol>
+</div>
+<div class="field"><label>Pourquoi cette candidature mérite-t-elle ce prix ?</label><textarea name="reason" required></textarea></div><small>Le nom du candidat et le numéro de téléphone seront visibles dans le tableau public.</small><div class="form-actions"><button class="btn gold" type="submit" disabled>Envoyer le dossier</button><button class="btn outline" type="button" data-save-draft disabled>Enregistrer le brouillon</button></div></form><div class="success" id="nominationOk" role="status"></div></div>
+</div>
+</section>
+</main>
+<footer><div class="container">© 2026 Les Élites Awards — Think Tank RDC Stratégie · <a href="tableau-de-bord.html">Tableau de bord</a></div></footer>
+<a class="back-to-top" href="#haut" aria-label="Retour en haut de page" title="Retour en haut de page"><span aria-hidden="true">&uarr;</span></a>
+<script>
+  if ("IntersectionObserver" in window && matchMedia("(prefers-reduced-motion: no-preference)").matches) {
+    const revealObserver = new IntersectionObserver(entries => {
+      for (const entry of entries) {
+        if (!entry.isIntersecting) continue;
+        entry.target.classList.add("scroll-reveal");
+        revealObserver.unobserve(entry.target);
+      }
+    }, { threshold: .05 });
+
+    const revealGroups = [
+      [".hero-content", ".kicker, h1, h2, p, .actions"],
+      [".head", "div, p"],
+      [".cards", ".card"],
+      [".sector", ".sector-head"],
+      [".cats", ".cat"],
+      ["#formulaires > .container", ".tabs, .formgrid"]
+    ];
+
+    for (const [selector, targets] of revealGroups) {
+      for (const group of document.querySelectorAll(selector)) {
+        const items = Array.from(group.children).filter(child => child.matches(targets));
+        items.forEach((item, index) => {
+          item.style.setProperty("--reveal-delay", Math.min(index, 3) * 75 + "ms");
+          revealObserver.observe(item);
+        });
+      }
+    }
+  }
+</script>
+<script>
+  const categorySelect = document.getElementById("categorySelect");
+
+  document.querySelectorAll("[data-category]").forEach(link => {
+    link.addEventListener("click", () => {
+      categorySelect.value = new URLSearchParams("category=" + link.dataset.category).get("category");
+    });
+  });
+
+
+</script>
+</body>
+</html>
