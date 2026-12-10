@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1.0">
+  <title>Sponsoring — Les Élites Awards</title>
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="offres.css">
+  <script src="scroll-position.js" defer></script>
+  <script src="supabase.config.js" defer></script>
+  <script src="supabase-client.js" defer></script>
+  <script src="gala-forms.js" defer></script>
+</head>
+<body id="haut">
+  <header>
+    <div class="container nav">
+      <a class="brand" href="index.html" aria-label="Accueil — Les Élites Awards"><img src="Logo_Les_Elites_Awards.png" alt="Les Élites Awards" width="861" height="575"></a>
+      <nav class="navlinks" aria-label="Navigation principale">
+        <a href="index.html">Accueil</a>
+        <a href="nomine.html">Nominations</a>
+        <a href="sponsors.html" aria-current="page">Sponsoring</a>
+      </nav>
+      <a class="btn gold" href="billetterie.html">Réserver</a>
+    </div>
+  </header>
+  <main>
+    <section class="sponsor-section" aria-labelledby="sponsor-title">
+      <div class="sponsor-cover">
+        <div class="container offer-heading">
+          <h1 id="sponsor-title">Catégories de partenaires et avantages</h1>
+        </div>
+      </div>
+      <div class="offer-stage sponsor-stage">
+        <div class="container">
+          <p class="offer-currency">Montants en dollars américains (USD)</p>
+          <div class="metal-offers">
+            <article class="metal-offer metal-silver">
+              <h2 class="metal-title">Partenaire Argent</h2>
+              <p class="metal-price">10 000 <span>$</span></p>
+              <ul class="metal-benefits">
+                <li>Logo sur les supports principaux</li>
+                <li>6 invitations VIP</li>
+                <li>Mention dans les discours</li>
+                <li>Visibilité sur les écrans</li>
+              </ul>
+              <a class="btn metal-action" href="#demande-sponsor" data-package="Partenaire Argent" aria-label="Choisir le partenariat Argent">Choisir cette offre</a>
+            </article>
+            <article class="metal-offer metal-gold metal-featured">
+              <h2 class="metal-title">Partenaire Or</h2>
+              <p class="metal-price">20 000 <span>$</span></p>
+              <ul class="metal-benefits">
+                <li>Logo sur tous les supports</li>
+                <li>Discours de 5 minutes</li>
+                <li>Stand d’exposition</li>
+                <li>10 invitations VIP</li>
+                <li>Couverture médiatique exclusive</li>
+              </ul>
+              <a class="btn metal-action" href="#demande-sponsor" data-package="Partenaire Or" aria-label="Choisir le partenariat Or">Choisir cette offre</a>
+            </article>
+            <article class="metal-offer metal-bronze">
+              <h2 class="metal-title">Partenaire Bronze</h2>
+              <p class="metal-price">5 000 <span>$</span></p>
+              <ul class="metal-benefits">
+                <li>Logo sur le programme et le site web</li>
+                <li>4 invitations VIP</li>
+              </ul>
+              <a class="btn metal-action" href="#demande-sponsor" data-package="Partenaire Bronze" aria-label="Choisir le partenariat Bronze">Choisir cette offre</a>
+            </article>
+            <article class="metal-offer metal-silver media-offer">
+              <h2 class="metal-title">Partenaire Média</h2>
+              <p class="metal-price">En nature</p>
+              <ul class="metal-benefits">
+                <li>Couverture médiatique</li>
+                <li>Visibilité croisée</li>
+              </ul>
+              <a class="btn metal-action" href="#demande-sponsor" data-package="Partenaire Média" aria-label="Choisir le partenariat Média">Choisir cette offre</a>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+  <section class="forms" id="demande-sponsor" aria-labelledby="sponsor-form-title">
+  <div class="container formcard">
+    <h2 id="sponsor-form-title">Demande de sponsoring</h2>
+    <form id="sponsorForm" method="post" autocomplete="off" data-draft-status="sponsorOk"><div class="grid2"><div class="field"><label>Entreprise / Organisation</label><input name="company" required></div><div class="field"><label>Personne de contact</label><input name="contact" required></div></div><div class="grid2"><div class="field"><label for="sponsor-phone">Téléphone (+243)</label><input id="sponsor-phone" type="tel" name="phone" placeholder="+243 000 000 000" required></div><div class="field"><label>Email</label><input type="email" name="email" required></div></div><div class="field"><label>Type de partenariat</label><select id="sponsorPackage" name="package"><option data-price="20000">Partenaire Or</option><option data-price="10000">Partenaire Argent</option><option data-price="5000">Partenaire Bronze</option><option data-in-kind>Partenaire Média</option><option>Partenaire officiel</option><option>Gold Sponsor</option><option>Silver Sponsor</option><option data-in-kind>Partenaire média</option><option>Autre</option></select></div><div class="field"><label>Message / proposition</label><textarea name="message"></textarea></div><small>Le nom du contact et le numéro de téléphone seront visibles dans le tableau public.</small><div class="form-actions"><button class="btn gold" type="submit" disabled>Envoyer le dossier</button><button class="btn outline" type="button" data-save-draft disabled>Enregistrer le brouillon</button></div></form>
+    <div class="success" id="sponsorOk" role="status"></div>
+  </div>
+</section>
+</main>
+  <footer><div class="container">© 2026 Les Élites Awards — Think Tank RDC Stratégie · <a href="tableau-de-bord.html">Tableau de bord</a></div></footer>
+<a class="back-to-top" href="#haut" aria-label="Retour en haut de page" title="Retour en haut de page"><span aria-hidden="true">&uarr;</span></a>
+<script>
+  const sponsorPackage = document.getElementById("sponsorPackage");
+
+  document.querySelectorAll("[data-package]").forEach(link => {
+    link.addEventListener("click", () => {
+      sponsorPackage.value = link.dataset.package;
+    });
+  });
+
+</script>
+</body>
+</html>

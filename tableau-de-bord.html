@@ -1,0 +1,125 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex">
+  <title>Tableau de bord | Les Élites Awards</title>
+  <link rel="stylesheet" href="tableau-de-bord.css?v=actions-noms">
+  <script src="supabase.config.js" defer></script>
+  <script src="supabase-client.js" defer data-dashboard></script>
+  <script src="tableau-de-bord.js?v=actions-noms" defer></script>
+</head>
+<body>
+  <svg class="symbols" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <symbol id="i-grid" viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/></symbol>
+    <symbol id="i-ticket" viewBox="0 0 24 24"><path d="M3 6h18v4a2 2 0 0 0 0 4v4H3v-4a2 2 0 0 0 0-4zM15 6v2m0 3v2m0 3v2"/></symbol>
+    <symbol id="i-award" viewBox="0 0 24 24"><circle cx="12" cy="8" r="5"/><path d="m8.7 12-2.5 8 5.8-2.5 5.8 2.5-2.5-8"/></symbol>
+    <symbol id="i-sponsor" viewBox="0 0 24 24"><rect x="3" y="7" width="18" height="13" rx="2"/><path d="M8 7V5a1 1 0 0 1 1-1h6a1 1 0 0 1 1 1v2M3 12h18m-9 0v2"/></symbol>
+    <symbol id="i-calendar" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M7 3v4m10-4v4M3 10h18"/></symbol>
+    <symbol id="i-pin" viewBox="0 0 24 24"><path d="M20 10c0 5-8 11-8 11S4 15 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="2.5"/></symbol>
+    <symbol id="i-home" viewBox="0 0 24 24"><path d="m3 10 9-7 9 7v10H3zM9 20v-6h6v6"/></symbol>
+    <symbol id="i-search" viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="6"/><path d="m15 15 5 5"/></symbol>
+    <symbol id="i-download" viewBox="0 0 24 24"><path d="M12 3v12m-4-4 4 4 4-4M4 16v4h16v-4"/></symbol>
+    <symbol id="i-plus" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></symbol>
+    <symbol id="i-chevron" viewBox="0 0 24 24"><path d="m7 10 5 5 5-5"/></symbol>
+    <symbol id="i-close" viewBox="0 0 24 24"><path d="m6 6 12 12M18 6 6 18"/></symbol>
+  </svg>
+  <a class="skip-link" href="#main">Aller au contenu</a>
+  <aside class="sidebar">
+    <a class="brand" href="index.html"><img src="Logo_Les_Elites_Awards.png" alt="Les Élites Awards" width="861" height="575"></a>
+    <nav class="side-nav" aria-label="Navigation du tableau de bord">
+      <span class="nav-heading">Organisation</span>
+      <a href="#apercu" data-section="all" aria-current="page"><svg><use href="#i-grid"/></svg><span>Vue d’ensemble</span></a>
+      <a href="#billetterie" data-section="tickets"><svg><use href="#i-ticket"/></svg><span>Billetterie</span></a>
+      <a href="#nominations" data-section="awards"><svg><use href="#i-award"/></svg><span>Nominations</span></a>
+      <a href="#sponsors" data-section="sponsors"><svg><use href="#i-sponsor"/></svg><span>Sponsors</span></a>
+    </nav>
+    <a class="public-link" href="index.html"><svg><use href="#i-home"/></svg> Site du gala</a>
+  </aside>
+  <div class="workspace">
+    <header class="topbar">
+      <span class="breadcrumb">Organisation <span aria-hidden="true">/</span> <strong id="breadcrumb">Vue d’ensemble</strong></span>
+      <label class="search"><svg><use href="#i-search"/></svg><input id="search" type="search" placeholder="Rechercher un dossier…" aria-label="Rechercher un dossier"></label>
+    </header>
+    <main id="main" class="content" tabindex="-1">
+      <div class="intro">
+        <div><h1>Tableau de bord</h1><p>Suivez la billetterie, les nominations et les partenariats du gala.</p></div>
+        <details class="new-menu">
+          <summary class="button button-primary"><svg><use href="#i-plus"/></svg>Nouveau brouillon<svg><use href="#i-chevron"/></svg></summary>
+          <div class="menu-items"><a href="index.html#formulaires">Réservation de billet</a><a href="nomine.html#candidature">Candidature</a><a href="sponsors.html#demande-sponsor">Demande de partenariat</a></div>
+        </details>
+      </div>
+      <section class="event" aria-labelledby="event-title">
+        <div class="event-content">
+          <p class="event-edition">Édition 2026</p>
+          <h2 id="event-title">Les Élites Awards</h2>
+          <div class="event-meta">
+            <span><svg><use href="#i-calendar"/></svg><time datetime="2026-12-23T18:00:00+01:00">23 décembre 2026 · 18 h–22 h</time></span>
+            <span><svg><use href="#i-pin"/></svg>Fleuve Congo Hôtel, Kinshasa</span>
+          </div>
+        </div>
+      </section>
+      <section class="stats" aria-label="Dossiers par type">
+        <a class="stat" href="#billetterie"><span class="stat-icon ticket"><svg><use href="#i-ticket"/></svg></span><span>Réservations<strong id="count-tickets">0</strong></span></a>
+        <a class="stat" href="#nominations"><span class="stat-icon award"><svg><use href="#i-award"/></svg></span><span>Nominations<strong id="count-awards">0</strong></span></a>
+        <a class="stat" href="#sponsors"><span class="stat-icon sponsor"><svg><use href="#i-sponsor"/></svg></span><span>Partenariats<strong id="count-sponsors">0</strong></span></a>
+      </section>
+      <section class="records" aria-labelledby="records-title">
+        <div class="records-header">
+          <div><h2 id="records-title">Suivi des dossiers</h2><p id="source-note" hidden></p></div>
+          <div class="record-actions">
+            <button type="button" class="button button-light" id="cloud-toggle" aria-pressed="false" hidden>Dossiers en ligne</button>
+            <button type="button" class="button button-light" id="admin-logout" hidden>Se déconnecter</button>
+            <button type="button" class="button button-light" id="source-toggle" aria-pressed="false">Mode démo</button>
+            <button type="button" class="button button-light" id="export" disabled><svg><use href="#i-download"/></svg>Exporter CSV</button>
+          </div>
+        </div>
+        <details class="admin-login" id="admin-access" hidden>
+          <summary>Connexion organisateur</summary>
+          <form id="admin-login" method="post">
+            <label>Adresse e-mail<input name="email" type="email" autocomplete="username" required></label>
+            <label>Mot de passe<input name="password" type="password" autocomplete="current-password" required></label>
+            <button class="button button-primary" type="submit">Se connecter</button>
+          </form>
+        </details>
+        <p id="admin-notice" class="admin-notice" role="status" tabindex="-1" hidden></p>
+        <div class="table-controls">
+          <nav class="tabs" aria-label="Types de dossiers">
+            <a href="#apercu" data-section="all" aria-current="page">Tous</a><a href="#billetterie" data-section="tickets">Billetterie</a><a href="#nominations" data-section="awards">Nominations</a><a href="#sponsors" data-section="sponsors">Sponsors</a>
+          </nav>
+          <label class="filter" id="status-control"><span class="sr-only">Filtrer par statut</span><select id="status-filter"><option value="">Tous les statuts</option></select><svg><use href="#i-chevron"/></svg></label>
+        </div>
+        <div class="table-scroll" tabindex="0" role="region" aria-label="Dossiers">
+          <table>
+            <thead><tr><th scope="col" id="name-column">Nom / Organisation</th><th scope="col" id="reference-column" hidden>Référence</th><th scope="col" id="phone-column" class="phone-number">Téléphone</th><th scope="col">Type</th><th scope="col" id="detail-column">Détail</th><th scope="col" id="status-column">Statut</th><th scope="col" id="action-column" class="row-action">Actions</th></tr></thead>
+            <tbody id="rows"></tbody>
+          </table>
+        </div>
+        <p class="table-footer" id="result-count" role="status"></p>
+      </section>
+      <noscript>Activez JavaScript pour consulter vos brouillons et utiliser les filtres.</noscript>
+    </main>
+  </div>
+  <dialog id="detail" aria-labelledby="detail-title">
+    <div class="dialog-header"><h2 id="detail-title">Dossier</h2><form method="dialog"><button class="icon-button" aria-label="Fermer"><svg><use href="#i-close"/></svg></button></form></div>
+    <dl id="detail-fields"></dl>
+    <a class="button button-primary" id="edit-draft" href="index.html#formulaires">Ouvrir le formulaire</a>
+    <button type="button" class="button button-danger" id="delete-from-detail" hidden>Supprimer le dossier</button>
+    <form id="edit-dossier" hidden>
+      <div class="admin-fields" id="edit-fields"></div>
+      <p id="edit-notice" role="status"></p>
+      <button type="submit" class="button button-primary">Enregistrer</button>
+    </form>
+  </dialog>
+  <dialog id="delete-dialog" aria-labelledby="delete-title" aria-describedby="delete-description">
+    <div class="dialog-header"><h2 id="delete-title">Supprimer le dossier</h2></div>
+    <p id="delete-description"></p>
+    <p id="delete-notice" role="status"></p>
+    <form id="delete-form" class="delete-actions">
+      <button type="button" class="button button-light" id="delete-cancel" autofocus>Annuler</button>
+      <button type="submit" class="button button-danger">Supprimer définitivement</button>
+    </form>
+  </dialog>
+</body>
+</html>
